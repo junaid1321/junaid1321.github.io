@@ -21,6 +21,3 @@ I built this portfolio individually using semantic HTML5, CSS3, and vanilla Java
 * Add dedicated automated tests or a small backend service for real form handling and API demonstrations.
 * Expand `space-sync` and `GameBoxd` with unit test suites and clearer standalone tagging if additional CLI-only projects are added.
 * Standardize cross-device typography fallbacks so display accents render identically across desktop and mobile operating systems.
-
-## 5. AI Assistance Note
-AI tools were used iteratively during drafting, code review, and documentation formatting; all final edits, repository commits, live browser checks, and viva explanations are my own.
