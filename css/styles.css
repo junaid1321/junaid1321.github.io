@@ -1,8 +1,9 @@
+/* Variables made in root will work everywhere*/
 :root {
-  --bg: #0c0f0e;
-  --surface: #141a18;
-  --text: #e6ece9;
-  --muted: #8b9a93;
+  --bg: black; 
+  --surface: black; 
+  --text: white;
+  --muted: grey;
   --accent: #10b981;
   --accent-hover: #059669;
   --border: #232d29;
@@ -34,6 +35,11 @@ body {
 .section {
   padding: 4rem 0;
   border-top: 1px solid var(--border);
+}
+
+.pakistan{
+  color: lightgreen;
+  font-weight: bold;
 }
 
 .skip-link {
