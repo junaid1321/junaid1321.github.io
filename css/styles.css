@@ -79,6 +79,16 @@ body {
   font-weight: 700;
 }
 
+.brand-text,
+.hero h1 {
+  font-family: "Times New Roman", Times, Georgia, serif;
+}
+
+.hero h1::first-letter {
+  font-size: 1.35em;
+  color: gold;
+}
+
 .monogram {
   display: inline-flex;
   align-items: center;
@@ -249,6 +259,10 @@ body {
 
 .mt-1 {
   margin-top: 1.25rem;
+}
+
+.mt-2 {
+  margin-top: 1.5rem;
 }
 
 /* Filter Bar */
